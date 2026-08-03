@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Help Ghulam Mustafa get to IFY 2026 in Ekaterinburg.">
+  <title>Fly Mustafa to IFY 2026</title>
+  <style>
+    :root { --ink:#10233d; --muted:#60708a; --blue:#2367d9; --pale:#edf5ff; --line:#dce6f2; --good:#11845b; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:#fff; font:16px/1.55 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    button, input, select, textarea { font:inherit; }
+    button { cursor:pointer; }
+    a { color:var(--blue); }
+    .wrap { width:min(1080px, calc(100% - 40px)); margin:auto; }
+    .hero { padding:28px 0 72px; background:linear-gradient(135deg,#f7fbff 0%,#fff 63%,#edf5ff 100%); border-bottom:1px solid var(--line); }
+    nav { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:68px; }
+    .brand { font-weight:800; letter-spacing:-.03em; text-decoration:none; color:var(--ink); }
+    .pill { display:inline-flex; align-items:center; gap:7px; padding:7px 11px; color:#1654b3; background:#eaf3ff; border-radius:999px; font-size:.84rem; font-weight:700; }
+    .dot { width:8px; height:8px; border-radius:50%; background:#1abd81; }
+    .hero-grid { display:grid; grid-template-columns:1.45fr .7fr; align-items:center; gap:60px; }
+    h1 { margin:14px 0 18px; max-width:740px; font-size:clamp(2.45rem, 6vw, 4.85rem); line-height:1.04; letter-spacing:-.06em; }
+    .lede { max-width:610px; margin:0; font-size:1.13rem; color:var(--muted); }
+    .cta-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:29px; }
+    .btn { border:1px solid transparent; border-radius:10px; padding:12px 18px; text-decoration:none; font-weight:750; transition:.18s transform,.18s background; }
+    .btn:hover { transform:translateY(-1px); }
+    .primary { color:#fff; background:var(--blue); box-shadow:0 8px 20px #2367d92e; }
+    .secondary { color:var(--ink); background:#fff; border-color:var(--line); }
+    .profile { text-align:center; }
+    .avatar { position:relative; width:185px; height:185px; margin:0 auto 17px; overflow:hidden; border:7px solid #fff; border-radius:50%; background:linear-gradient(145deg,#b9d9ff,#518bda); box-shadow:0 16px 35px #194c8640; display:grid; place-items:center; color:#fff; font-size:3rem; font-weight:800; }
+    .avatar img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:22% center; background:#83aee2; }
+    .profile strong { display:block; font-size:1.12rem; }
+    .profile span { color:var(--muted); font-size:.9rem; }
+    section { padding:75px 0; }
+    .section-head { max-width:690px; margin-bottom:30px; }
+    h2 { margin:0 0 8px; font-size:clamp(1.65rem,3vw,2.35rem); line-height:1.15; letter-spacing:-.04em; }
+    .section-head p { margin:0; color:var(--muted); }
+    .progress-card { padding:31px; border:1px solid var(--line); border-radius:16px; box-shadow:0 12px 35px #183b680a; }
+    .progress-top { display:flex; justify-content:space-between; align-items:end; gap:18px; }
+    .raised { font-size:clamp(2.15rem, 5vw, 3.2rem); line-height:1; font-weight:850; letter-spacing:-.06em; }
+    .raised small { color:var(--muted); font-size:.4em; font-weight:650; letter-spacing:0; }
+    .live { color:var(--good); font-size:.88rem; font-weight:750; white-space:nowrap; }
+    .bar { height:14px; margin:24px 0 18px; overflow:hidden; border-radius:999px; background:#e8eef6; }
+    .bar > i { display:block; width:0%; height:100%; border-radius:inherit; background:linear-gradient(90deg,#2367d9,#51a2f6); transition:width .65s ease; }
+    .stats { display:flex; gap:32px; flex-wrap:wrap; color:var(--muted); font-size:.9rem; }
+    .stats b { display:block; color:var(--ink); font-size:1.18rem; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .card { padding:24px; border:1px solid var(--line); border-radius:14px; background:#fff; }
+    .icon { display:grid; place-items:center; width:43px; height:43px; margin-bottom:18px; border-radius:11px; background:var(--pale); color:var(--blue); font-size:1.35rem; font-weight:800; }
+    .card h3 { margin:0 0 7px; font-size:1.05rem; }
+    .card p { margin:0 0 15px; color:var(--muted); font-size:.93rem; }
+    .story { background:#f8fbff; border-block:1px solid var(--line); }
+    .story-text { max-width:770px; font-size:clamp(1.25rem,2.2vw,1.65rem); line-height:1.5; letter-spacing:-.02em; }
+    .payment-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+    .payment { display:flex; flex-direction:column; padding:22px; min-height:180px; border:1px solid var(--line); border-radius:14px; }
+    .payment .method { color:var(--blue); font-size:.82rem; font-weight:800; text-transform:uppercase; letter-spacing:.07em; }
+    .payment code { margin:8px 0 auto; overflow-wrap:anywhere; color:var(--ink); font:600 1rem/1.4 ui-monospace,SFMono-Regular,Consolas,monospace; }
+    .copy { align-self:start; margin-top:15px; padding:7px 10px; border:1px solid var(--line); border-radius:8px; color:var(--ink); background:#fff; font-size:.83rem; font-weight:700; }
+    .note { margin:20px 0 0; color:var(--muted); font-size:.88rem; }
+    .donors { background:#f8fbff; border-block:1px solid var(--line); }
+    .donor-list { display:grid; gap:11px; }
+    .donor { display:grid; grid-template-columns:1fr auto; gap:4px 20px; align-items:center; padding:16px 18px; border:1px solid var(--line); border-radius:12px; background:#fff; }
+    .donor-name { font-weight:800; }
+    .donor-message { color:var(--muted); font-size:.92rem; }
+    .donor-amount { color:var(--good); font-size:1.07rem; font-weight:850; }
+    .donor-time { color:var(--muted); font-size:.78rem; text-align:right; }
+    .empty { padding:25px; color:var(--muted); text-align:center; border:1px dashed var(--line); border-radius:12px; }
+    footer { padding:32px 0; color:var(--muted); font-size:.88rem; }
+    .share { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+    .modal { position:fixed; z-index:10; inset:0; display:none; place-items:center; padding:20px; background:#0d234a88; }
+    .modal.open { display:grid; }
+    .dialog { width:min(500px,100%); max-height:calc(100vh - 40px); overflow:auto; padding:27px; border-radius:16px; background:#fff; box-shadow:0 24px 70px #061b3e66; }
+    .dialog-head { display:flex; justify-content:space-between; gap:20px; align-items:start; }
+    .close { border:0; background:none; font-size:1.65rem; line-height:1; color:var(--muted); }
+    form { margin-top:18px; }
+    label { display:block; margin:15px 0 6px; font-size:.9rem; font-weight:700; }
+    input,select,textarea { width:100%; padding:11px 12px; color:var(--ink); background:#fff; border:1px solid #cbd8e8; border-radius:8px; outline:none; }
+    input:focus,select:focus,textarea:focus { border-color:var(--blue); box-shadow:0 0 0 3px #2367d91a; }
+    textarea { resize:vertical; min-height:75px; }
+    .check { display:flex; gap:9px; align-items:center; margin-top:14px; font-weight:500; }
+    .check input { width:auto; }
+    .form-error { min-height:22px; margin:11px 0 0; color:#b42318; font-size:.88rem; }
+    .form-submit { width:100%; margin-top:8px; }
+    @media (max-width:700px) { .wrap { width:min(100% - 28px,1080px); } .hero { padding-bottom:48px; } nav { margin-bottom:40px; } .hero-grid { grid-template-columns:1fr; gap:32px; } .profile { grid-row:1; } .avatar { width:145px; height:145px; } .cards,.payment-grid { grid-template-columns:1fr; } section { padding:55px 0; } .progress-card { padding:23px; } .stats { gap:18px; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <nav><a class="brand" href="#top">MUSTAFA × IFY</a><span class="pill"><i class="dot"></i> Fundraiser open</span></nav>
+      <div class="hero-grid" id="top">
+        <div>
+          <span class="pill">IFY 2026 · Ekaterinburg · Sept 11–17</span>
+          <h1>Selected from 100,000+ applicants. Just need a flight.</h1>
+          <p class="lede">I’m raising the final $1,000 to represent Pakistan at the International Festival of Youth 2026. Every contribution gets me one step closer to Ekaterinburg.</p>
+          <div class="cta-row"><button class="btn primary" data-open-modal>I donated</button><a class="btn secondary" href="#payment">Payment methods</a></div>
+        </div>
+        <div class="profile">
+          <div class="avatar" aria-label="Photo of Ghulam Mustafa">GM<img src="gm_poster.png" alt="Ghulam Mustafa" onerror="this.remove()"></div>
+          <strong>Ghulam Mustafa</strong><span>Pakistan · IFY 2026 delegate</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section><div class="wrap">
+      <div class="section-head"><h2>Flight fund</h2><p>Live, self-reported support from people helping make this trip possible.</p></div>
+      <div class="progress-card">
+        <div class="progress-top"><div class="raised" id="raised">$0 <small>of $1,000</small></div><div class="live">● Live from Firebase</div></div>
+        <div class="bar" aria-label="Fundraising progress"><i id="progress-fill"></i></div>
+        <div class="stats"><span><b id="donor-count">0</b>supporters</span><span><b id="days-left">—</b>days left · Aug 26 deadline</span></div>
+      </div>
+    </div></section>
+
+    <section><div class="wrap">
+      <div class="section-head"><h2>The proof is here</h2><p>A few details behind the invitation and the person heading to IFY.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">↗</div><h3>Official invitation</h3><p>Invitation letter for the International Festival of Youth 2026 in Ekaterinburg.</p><a href="Official%20Invitation%20to%20the%20event.pdf" download>Download invitation PDF</a></article>
+        <article class="card"><div class="icon">★</div><h3>Microsoft Student Ambassador</h3><p>Gold Microsoft Learn Student Ambassador, recognized for student community impact.</p><a href="#story">Read my story</a></article>
+        <article class="card"><div class="icon">ID</div><h3>SZABIST student</h3><p>Student at Shaheed Zulfikar Ali Bhutto Institute of Science and Technology (SZABIST).</p><a href="mailto:g.mustafa4006@gmail.com">Request verification</a></article>
+      </div>
+    </div></section>
+
+    <section class="story" id="story"><div class="wrap"><div class="section-head"><h2>Why this matters</h2></div><p class="story-text">I’m a first-generation student from Tharparkar, Sindh. Getting selected for IFY from more than 100,000 applicants is a chance to carry my community’s perspective into a global room—and bring the learning back home.</p></div></section>
+
+    <section id="payment"><div class="wrap">
+      <div class="section-head"><h2>Ways to contribute</h2><p>Please make your payment first, then use the “I donated” form so it appears on the live wall.</p></div>
+      <div class="payment-grid">
+        <article class="payment"><span class="method">Wise / PayPal</span><code>g.mustafa4006@gmail.com</code><button class="copy" data-copy="g.mustafa4006@gmail.com">Copy email</button></article>
+        <article class="payment"><span class="method">Easypaisa / JazzCash</span><code>+92 349 5457536</code><button class="copy" data-copy="+923495457536">Copy number</button></article>
+        <article class="payment"><span class="method">USDT · TRC20</span><code>Wallet details coming soon</code><button class="copy" disabled>Coming soon</button></article>
+        <article class="payment"><span class="method">Bank transfer</span><code>Bank details coming soon</code><button class="copy" disabled>Coming soon</button></article>
+      </div>
+      <p class="note">Donations are self-reported. Contact <a href="mailto:g.mustafa4006@gmail.com">g.mustafa4006@gmail.com</a> to verify.</p>
+    </div></section>
+
+    <section class="donors" id="donors"><div class="wrap">
+      <div class="section-head"><h2>Supporters wall</h2><p>Thank you for helping turn an invitation into a journey.</p></div>
+      <div class="donor-list" id="donor-list"><div class="empty">Loading live donations…</div></div>
+      <div class="share"><a class="btn secondary" id="whatsapp-share" target="_blank" rel="noopener">Share on WhatsApp</a><a class="btn secondary" id="twitter-share" target="_blank" rel="noopener">Share on X</a></div>
+    </div></section>
+  </main>
+  <footer><div class="wrap">© 2026 Ghulam Mustafa · Thank you for believing in a first-generation student’s journey.</div></footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="dialog"><div class="dialog-head"><div><h2 id="modal-title">Thank you for donating</h2><p class="note">Add your contribution to the live wall.</p></div><button class="close" aria-label="Close" data-close-modal>×</button></div>
+      <form id="donation-form">
+        <label for="name">Name</label><input id="name" maxlength="60" placeholder="Your name">
+        <label for="amount">Amount (USD)</label><input id="amount" type="number" min="0.01" max="100000" step="0.01" placeholder="25" required>
+        <label for="method">Payment method</label><select id="method" required><option value="">Select one</option><option>Wise / PayPal</option><option>Easypaisa / JazzCash</option><option>USDT TRC20</option><option>Bank transfer</option><option>Other</option></select>
+        <label for="message">Message <span style="font-weight:400;color:#60708a">(optional)</span></label><textarea id="message" maxlength="180" placeholder="A few words of encouragement"></textarea>
+        <label class="check"><input id="anonymous" type="checkbox"> Donate anonymously</label>
+        <p class="form-error" id="form-error" role="alert"></p><button class="btn primary form-submit" type="submit">Add my donation</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Firebase: replace this object with the config from Firebase Console → Project settings → Your apps. -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyDCwjZOY8wei13k3Yw7R3wOBDNov96QBcY",
+      authDomain: "fundmedashboard.firebaseapp.com",
+      databaseURL: "https://fundmedashboard-default-rtdb.firebaseio.com",
+      projectId: "fundmedashboard",
+      storageBucket: "fundmedashboard.firebasestorage.app",
+      messagingSenderId: "1092140180950",
+      appId: "1:1092140180950:web:019889cf60e8c7582b7077",
+      measurementId: "G-XF42H2E88X"
+    };
+    const GOAL = 1000;
+    const DEADLINE = new Date("2026-08-26T23:59:59+05:00");
+    const $ = (id) => document.getElementById(id);
+    const money = new Intl.NumberFormat("en-US", { style:"currency", currency:"USD", maximumFractionDigits:2 });
+    const escapeHTML = (value="") => String(value).replace(/[&<>'"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;","\"":"&quot;"}[c]));
+    const days = Math.max(0, Math.ceil((DEADLINE - new Date()) / 86400000));
+    $("days-left").textContent = days;
+    const pageURL = window.location.href.split("#")[0];
+    const shareText = "Help Ghulam Mustafa, a first-generation student from Tharparkar, reach IFY 2026 in Ekaterinburg. Every contribution helps cover his flight.";
+    $("whatsapp-share").href = "https://wa.me/?text=" + encodeURIComponent(shareText + " " + pageURL);
+    $("twitter-share").href = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(shareText) + "&url=" + encodeURIComponent(pageURL);
+
+    function renderDonations(raw) {
+      const donations = Object.entries(raw || {}).map(([id, d]) => ({ id, ...d })).filter(d => Number(d.amount) > 0);
+      donations.sort((a,b) => (b.timestamp || 0) - (a.timestamp || 0));
+      const total = donations.reduce((sum,d) => sum + Number(d.amount), 0);
+      $("raised").innerHTML = money.format(total) + " <small>of $1,000</small>";
+      $("donor-count").textContent = donations.length;
+      $("progress-fill").style.width = Math.min(100, total / GOAL * 100) + "%";
+      $("donor-list").innerHTML = donations.length ? donations.map(d => {
+        const when = d.timestamp ? new Date(d.timestamp).toLocaleString([], { dateStyle:"medium", timeStyle:"short" }) : "Just now";
+        const name = d.name === "Anonymous" ? "Anonymous supporter" : d.name;
+        return `<article class="donor"><div><div class="donor-name">${escapeHTML(name)}</div>${d.message ? `<div class="donor-message">${escapeHTML(d.message)}</div>` : ""}</div><div><div class="donor-amount">${money.format(Number(d.amount))}</div><div class="donor-time">${when}</div></div></article>`;
+      }).join("") : '<div class="empty">Be the first supporter on the wall.</div>';
+    }
+    function configReady() { return firebaseConfig.apiKey !== "PASTE_YOUR_API_KEY" && firebaseConfig.databaseURL.includes("firebaseio.com"); }
+    let donationsRef;
+    if (configReady()) {
+      firebase.initializeApp(firebaseConfig);
+      donationsRef = firebase.database().ref("donations");
+      donationsRef.on("value", snapshot => renderDonations(snapshot.val()), () => { $("donor-list").innerHTML = '<div class="empty">Unable to load donations. Please try again shortly.</div>'; });
+    } else {
+      $("donor-list").innerHTML = '<div class="empty">Live donations will appear once Firebase is connected.</div>';
+    }
+    const modal = $("modal");
+    document.querySelectorAll("[data-open-modal]").forEach(b => b.addEventListener("click", () => { modal.classList.add("open"); $("name").focus(); }));
+    document.querySelectorAll("[data-close-modal]").forEach(b => b.addEventListener("click", () => modal.classList.remove("open")));
+    modal.addEventListener("click", e => { if (e.target === modal) modal.classList.remove("open"); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") modal.classList.remove("open"); });
+    document.querySelectorAll(".copy[data-copy]").forEach(button => button.addEventListener("click", async () => { try { await navigator.clipboard.writeText(button.dataset.copy); const old = button.textContent; button.textContent = "Copied!"; setTimeout(() => button.textContent = old, 1500); } catch { button.textContent = "Copy failed"; } }));
+    $("donation-form").addEventListener("submit", async e => {
+      e.preventDefault(); const error = $("form-error"); error.textContent = "";
+      if (!$("anonymous").checked && !$("name").value.trim()) { error.textContent = "Please enter your name or choose to donate anonymously."; return; }
+      if (!donationsRef) { error.textContent = "Firebase is not configured yet. Add your Firebase config near the bottom of this file."; return; }
+      const submit = e.submitter; submit.disabled = true; submit.textContent = "Adding donation…";
+      try {
+        await donationsRef.push({ name: $("anonymous").checked ? "Anonymous" : $("name").value.trim(), amount: Number($("amount").value), method: $("method").value, message: $("message").value.trim(), timestamp: firebase.database.ServerValue.TIMESTAMP });
+        e.target.reset(); modal.classList.remove("open");
+      } catch (err) { error.textContent = "Couldn’t add the donation. Please check your connection and try again."; }
+      finally { submit.disabled = false; submit.textContent = "Add my donation"; }
+    });
+  </script>
+</body>
+</html>
